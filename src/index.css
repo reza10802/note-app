@@ -1,0 +1,158 @@
+body{
+  background-color: whitesmoke;
+  font-family:Arial;
+}
+
+h2{
+  display: inline-block;
+}
+
+span{
+  font-size: 1.8rem;
+}
+
+.container{
+  padding: 20px;
+
+}
+
+.note-header{
+  font-weight: bold;
+  border-bottom: 1px solid black;
+  padding: 5px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+} 
+
+select{
+  height: min-content;
+  border-radius: 5px;
+  width: 9%;
+  min-width: 160px;
+}
+
+.note-app{
+  
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.note-creator{
+  border-radius: 10px;
+  width: 30%;
+  text-align: center;
+}
+
+.note-results{
+  padding: 10px;
+  border-radius: 10px;
+  width: 55%;
+  text-align: center;
+}
+
+.note-form{
+  display: grid;
+  gap: 1.5rem;
+}
+
+.note-submit{
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-color: rgba(0, 0, 255, 0.76);
+}
+
+input{
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.note-item{
+  background-color: white;
+  margin-bottom:20px ;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.note-item-header{
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  border-bottom: 1px solid #757575;
+  margin-bottom: 5px;
+}
+
+.note-item-footer{
+  color: #757575;
+}
+
+.actions{
+ display: flex;
+  align-items: center;
+  
+}
+
+.title{
+  float: left;
+  font-weight: bold;
+}
+
+.desc{
+  color: #757575;
+  float: left;
+  clear: left;
+}
+
+.note-input{
+  cursor: pointer; 
+  width: 18px;
+  height:18px; 
+}
+
+.note-btn{
+  border: none;
+  cursor: pointer;  
+  font-size: 18px;
+  background-color: white;  
+}
+
+.complete .child{
+  text-decoration: line-through;
+}
+
+
+/* 
+ */
+
+ .filterNav{
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  margin-right: 5%;
+
+ }
+
+ .filterNav li{
+  color: #757575;
+  cursor: pointer;
+ }
+
+ .filterNav li:hover{
+  color: #505050;
+ }
+
+ .filterNav span{
+  font-size: 1rem;
+  padding: 2px;
+  border-radius: 50%;
+  background-color: #75757552;
+ }
